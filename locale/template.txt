@@ -1,0 +1,4 @@
+# textdomain: cinematic_zoom
+
+Cinematic Zoom=
+Makes zooming look nicer.=
